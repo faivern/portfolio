@@ -546,18 +546,11 @@ export const generatedProjects: Project[] = [
     githubUrl: "https://github.com/faivern/job-angler",
     screenshots: [
       {
-        src: "/projects/Job-Angler/feed-dark.png",
-        width: 1480,
-        height: 960,
-        alt: "Dark job feed with experience badges and a graduate developer listing",
-        caption: "The dark job feed with fictional listings and a selected role."
-      },
-      {
         src: "/projects/Job-Angler/feed-light.png",
         width: 1480,
         height: 960,
         alt: "Light job feed with filters, color-coded summary cards, and job details",
-        caption: "The same demo feed in the light theme."
+        caption: "The job feed with fictional listings and a selected role."
       },
       {
         src: "/projects/Job-Angler/applications.png",
