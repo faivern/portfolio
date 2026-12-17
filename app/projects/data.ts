@@ -546,28 +546,28 @@ export const generatedProjects: Project[] = [
     githubUrl: "https://github.com/faivern/job-angler",
     screenshots: [
       {
-        src: "/projects/Job-Angler/feed-light.png",
+        src: "/projects/Job-Angler/feed-light.png?v=3474cc7",
         width: 1480,
         height: 960,
         alt: "Light job feed with filters, color-coded summary cards, and job details",
         caption: "The job feed with fictional listings and a selected role."
       },
       {
-        src: "/projects/Job-Angler/applications.png",
+        src: "/projects/Job-Angler/applications.png?v=3474cc7",
         width: 1480,
         height: 960,
         alt: "Application tracker with Preparing, Applied, and Interview stages",
         caption: "Sample applications at different stages."
       },
       {
-        src: "/projects/Job-Angler/map.png",
+        src: "/projects/Job-Angler/map.png?v=3474cc7",
         width: 1480,
         height: 960,
         alt: "Map showing sample job clusters and a list of Swedish cities",
         caption: "The map groups demo openings by location."
       },
       {
-        src: "/projects/Job-Angler/sources.png",
+        src: "/projects/Job-Angler/sources.png?v=3474cc7",
         width: 1480,
         height: 960,
         alt: "Sources page listing three fictional job boards and their status",
