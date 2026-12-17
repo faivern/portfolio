@@ -237,8 +237,10 @@ evidence in the case-study file, not in `screenshots`). Projects with neither
 fall back to a tile bearing their category icon.
 
 On pointer devices a card shows only its preview and title until hover or
-keyboard focus unfolds the description, status and technologies. The disclosure
-is gated on `(hover: hover) and (pointer: fine)`, so touch devices — which have
+keyboard focus unfolds the description, status and technologies. In the
+two-column desktop grid, resting titles use one line with an ellipsis. Hover
+or keyboard focus reveals the full title; touch devices always show it.
+The details disclosure is gated on `(hover: hover) and (pointer: fine)`, so touch devices — which have
 no hover state — always show the whole card. The details stay in the DOM in
 both cases, so assistive technology and crawlers see them regardless.
 

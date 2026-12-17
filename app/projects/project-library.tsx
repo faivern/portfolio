@@ -156,20 +156,20 @@ export default function ProjectLibrary() {
                   )}
                 </span>
 
-                <span className="flex flex-1 flex-col p-6">
+                <span className="flex min-w-0 flex-1 flex-col p-6">
                   <span className="flex items-center justify-between gap-4 font-sans text-[0.65rem] tracking-[0.12em] text-muted">
-                    <span className="inline-flex items-center gap-1.5">
+                    <span className="inline-flex min-w-0 items-center gap-1.5">
                       <CategoryIcon
                         aria-hidden="true"
                         focusable="false"
                         className="h-4 w-4 shrink-0 text-area-accent"
                       />
-                      {p.projectType}
+                      <span className="project-card-type">{p.projectType}</span>
                     </span>
-                    <span>{p.year}</span>
+                    <span className="shrink-0">{p.year}</span>
                   </span>
 
-                  <h2 className="link-rule mt-4 w-fit font-serif text-2xl leading-snug tracking-[0.04em]">
+                  <h2 className="project-card-title link-rule mt-4 w-fit font-serif text-2xl leading-snug tracking-[0.04em]">
                     {p.title}
                   </h2>
 

@@ -393,6 +393,27 @@ a.paper-panel:hover {
   transform: scale(1.04);
 }
 
+/* The two-column desktop grid gets one title row per resting card.
+   Expand the same text on hover or keyboard focus; phones keep it wrapped. */
+.project-card-title {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 40rem) and (hover: hover) and (pointer: fine) {
+  .project-card-type {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .project-card:not(:hover):not(:focus-visible) .project-card-title {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}
+
 /* Pointer devices get a thumbnail-and-title card that unfolds its
    description on hover or keyboard focus. Touch has no hover state, so
    there the details simply stay open. The 0fr -> 1fr grid row is what
