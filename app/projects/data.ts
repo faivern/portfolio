@@ -497,6 +497,92 @@ export const generatedProjects: Project[] = [
     screenshots: [],
   },
   {
+    areas: [
+      "Software Development"
+    ],
+    projectType: "Device Application",
+    slug: "Job-Angler",
+    title: "Job Angler",
+    tagline: "A Windows app for finding junior roles and tracking applications across job boards.",
+    description: "An Electron desktop app that combines job listings, groups cross-posts, and keeps application tracking in a local SQLite database.",
+    problem: "I was checking the same job boards every day, seeing the same opening on different sites, and losing track of which applications I'd already sent.",
+    solution: "I built a Windows app that brings selected boards into one feed. It shows where a listing came from, helps me spot roles that match my experience, and keeps bookmarks, notes, and application stages on my computer.",
+    highlights: [
+      {
+        title: "Find relevant jobs",
+        detail: "Filter by experience, location, and work mode, or explore advertised locations on a map."
+      },
+      {
+        title: "Track applications",
+        detail: "Save promising roles and move them through preparing, applied, and interview stages."
+      },
+      {
+        title: "See which sources are current",
+        detail: "Check when each board last refreshed and see when a source needs attention."
+      }
+    ],
+    technicalProof: [
+      {
+        title: "Cross-source deduplication",
+        detail: "The feed groups likely cross-posts while preserving links to the original boards. Refreshes preserve existing application notes and stages."
+      },
+      {
+        title: "A lighter desktop feed",
+        detail: "The React interface renders 24 results per page. Supported employer logos load when visible and are cached locally for reuse."
+      }
+    ],
+    year: "2026",
+    category: "Device Apps",
+    platforms: [
+      "Desktop"
+    ],
+    techStack: [
+      "Electron",
+      "React",
+      "SQLite",
+      "Node.js"
+    ],
+    status: "demo",
+    githubUrl: "https://github.com/faivern/job-angler",
+    screenshots: [
+      {
+        src: "/projects/Job-Angler/feed-dark.png",
+        width: 1480,
+        height: 960,
+        alt: "Dark job feed with experience badges and a graduate developer listing",
+        caption: "The dark job feed with fictional listings and a selected role."
+      },
+      {
+        src: "/projects/Job-Angler/feed-light.png",
+        width: 1480,
+        height: 960,
+        alt: "Light job feed with filters, color-coded summary cards, and job details",
+        caption: "The same demo feed in the light theme."
+      },
+      {
+        src: "/projects/Job-Angler/applications.png",
+        width: 1480,
+        height: 960,
+        alt: "Application tracker with Preparing, Applied, and Interview stages",
+        caption: "Sample applications at different stages."
+      },
+      {
+        src: "/projects/Job-Angler/map.png",
+        width: 1480,
+        height: 960,
+        alt: "Map showing sample job clusters and a list of Swedish cities",
+        caption: "The map groups demo openings by location."
+      },
+      {
+        src: "/projects/Job-Angler/sources.png",
+        width: 1480,
+        height: 960,
+        alt: "Sources page listing three fictional job boards and their status",
+        caption: "Connected boards and their last check in the demo workspace."
+      }
+    ]
+  },
+  {
     areas: ["Software Development"],
     projectType: "Systems & Hardware",
     slug: "Distributed-Ad-Platform",
